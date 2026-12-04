@@ -6,6 +6,76 @@
       "siteUrl": "https://www.bbc.co.uk/news/business",
       "articles": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0",
+          "author": null,
+          "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+          "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T10:51:22.000Z",
+          "wordCount": 7880,
+          "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw5y12262y5no#0",
+          "author": null,
+          "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T10:09:32.000Z",
+          "wordCount": 8163,
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm868vjl9502o#1",
+          "author": null,
+          "description": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+          "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T06:26:00.000Z",
+          "wordCount": 9787,
+          "title": "Who are the winners and losers from the Scottish Budget?",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm868vjl9502o#3",
+          "author": null,
+          "description": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+          "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T06:26:00.000Z",
+          "wordCount": 9787,
+          "title": "Who are the winners and losers from the Scottish Budget?",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o#0",
+          "author": null,
+          "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+          "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T01:51:56.000Z",
+          "wordCount": 6580,
+          "title": "Number of billionaires hits record high, banking giant says",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo#0",
+          "author": null,
+          "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+          "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T00:14:54.000Z",
+          "wordCount": 9078,
+          "title": "Why people see totally different social media comments",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o#0",
+          "author": null,
+          "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+          "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-04T00:09:49.000Z",
+          "wordCount": 8076,
+          "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
           "author": null,
           "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
@@ -3404,26 +3474,6 @@
           "wordCount": 7846,
           "title": "Interest rates expected to rise for first time in over three years",
           "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5e8c/live/91074120-d849-11f1-b870-55415e6a9944.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6lykq2qjn2vo#0",
-          "author": null,
-          "description": "Pound reaches highest level against a basket of currencies since the Brexit referendum a decade ago",
-          "link": "https://www.bbc.co.uk/news/articles/c6lykq2qjn2vo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-04T23:30:28.000Z",
-          "wordCount": 5892,
-          "title": "Pound rises to its highest level since the Brexit referendum",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d226/live/51085d40-d897-11f1-bffe-b94c467713ac.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cv8ez3p3ge5ko#0",
-          "author": null,
-          "description": "Musk spent nearly $500m in the 2026 US midterm elections, an individual election spending record.",
-          "link": "https://www.bbc.co.uk/news/articles/cv8ez3p3ge5ko?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-04T21:41:15.000Z",
-          "wordCount": 8763,
-          "title": "Elon Musk's millions failed to deliver Republican wins in fierce midterms",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7ae2/live/ce22be10-d851-11f1-b710-b15e87d8ef65.jpg"
         }
       ]
     },
@@ -3438,6 +3488,96 @@
       "feedUrl": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
       "siteUrl": "https://www.nytimes.com/section/business",
       "articles": [
+        {
+          "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+          "author": "Natalie Kitroeff, Tripp Mickle, Carlos Prieto, Anna Foley, Chris Benderev, Eric Krupke, Rob Szypko, Paige Cowett, Dan Powell, Elisheba Ittoop and Chris Wood",
+          "description": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
+          "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+          "publishedOn": "2026-12-04T11:01:39.000Z",
+          "wordCount": null,
+          "title": "The Public Interrogation of Jensen Huang",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+          "author": "Colby Smith",
+          "description": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+          "publishedOn": "2026-12-04T10:44:59.000Z",
+          "wordCount": null,
+          "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+          "author": "Lydia DePillis",
+          "description": "",
+          "link": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+          "publishedOn": "2026-12-04T10:43:56.000Z",
+          "wordCount": null,
+          "title": "Here’s the latest.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+          "author": "Jeff Sommer",
+          "description": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+          "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+          "publishedOn": "2026-12-04T10:02:48.000Z",
+          "wordCount": null,
+          "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+          "author": "Sui-Lee Wee, Paul Mozur and Xinyun Wu",
+          "description": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+          "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+          "publishedOn": "2026-12-04T10:02:06.000Z",
+          "wordCount": null,
+          "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+          "author": "Elaine Glusac",
+          "description": "Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.",
+          "link": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+          "publishedOn": "2026-12-04T10:01:01.000Z",
+          "wordCount": null,
+          "title": "How to Get Your Ski Gear to the Mountain",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+          "author": "Matthew Goldstein",
+          "description": "A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.",
+          "link": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+          "publishedOn": "2026-12-04T10:00:49.000Z",
+          "wordCount": null,
+          "title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+          "author": "Jessica Iredale",
+          "description": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
+          "link": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+          "publishedOn": "2026-12-04T10:00:28.000Z",
+          "wordCount": null,
+          "title": "Don’t Count Out ‘Bloomies’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "author": "The New York Times",
+          "description": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "publishedOn": "2026-12-04T01:51:18.000Z",
+          "wordCount": null,
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/jensen-huang-senate-hearing-takeaways",
           "author": "The New York Times",
@@ -8007,86 +8147,6 @@
           "wordCount": null,
           "title": "Trump Administration Moves to Oust Arbitrators as Doctor Payouts Soar",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/trump-lisa-cook-fed-governor.html",
-          "author": "Tony Romm",
-          "description": "The administration pushed back a hearing for Lisa D. Cook, the Federal Reserve governor that President Trump has tried to fire, after her lawyers raised scheduling issues.",
-          "link": "https://www.nytimes.com/2026/11/04/business/trump-lisa-cook-fed-governor.html",
-          "publishedOn": "2026-11-04T22:55:30.000Z",
-          "wordCount": null,
-          "title": "White House Delays Hearing on Fed Governor",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/trump-media-truth-social-midterm-elections.html",
-          "author": "Matthew Goldstein",
-          "description": "Trump Media & Technology Group’s stock plunged 24 percent a day after Democrats made huge gains in the midterm elections.",
-          "link": "https://www.nytimes.com/2026/11/04/business/trump-media-truth-social-midterm-elections.html",
-          "publishedOn": "2026-11-04T22:37:45.000Z",
-          "wordCount": null,
-          "title": "Trump Media’s Shares Fall to Record Low After Midterms",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/midterm-elections-stock-market.html",
-          "author": "Sui-Lee Wee, Aruni Soni, Eshe Nelson and Joe Rennison",
-          "description": "Markets traded higher as investors foresaw gridlock in Washington, typically a bullish signal.",
-          "link": "https://www.nytimes.com/2026/11/04/business/midterm-elections-stock-market.html",
-          "publishedOn": "2026-11-04T21:40:20.000Z",
-          "wordCount": null,
-          "title": "Stocks Rise as Democrats Flip Control of Congress",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/mcdonalds-mcrib-lawsuit.html",
-          "author": "Victor Mather",
-          "description": "A judge in Chicago ruled that the class-action lawsuit could proceed.",
-          "link": "https://www.nytimes.com/2026/11/04/business/mcdonalds-mcrib-lawsuit.html",
-          "publishedOn": "2026-11-04T21:24:08.000Z",
-          "wordCount": 7241,
-          "title": "A Lawsuit Says the McRib Is Lacking Something You Might Expect It to Have",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/04/multimedia/04xp-mcrib-cwpj/04xp-mcrib-cwpj-facebookJumbo.jpg"
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/cvs-health-split.html",
-          "author": "Rebecca Robbins and Reed Abelson",
-          "description": "In a breakup planned for 2028, CVS Health intends to keep together its insurance and pharmacy benefits divisions and create a separate company for its pharmacies.",
-          "link": "https://www.nytimes.com/2026/11/04/business/cvs-health-split.html",
-          "publishedOn": "2026-11-04T21:20:03.000Z",
-          "wordCount": null,
-          "title": "CVS to Split Off Drugstore Business, Ending Its Bigger-Is-Better Era",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/musk-elections-spacex-tesla-stocks.html",
-          "author": "Ryan Mac and Jack Ewing",
-          "description": "The world’s richest person has antagonized Democrats, some of whom have signaled their intent to investigate him when they take control of Congress.",
-          "link": "https://www.nytimes.com/2026/11/04/business/musk-elections-spacex-tesla-stocks.html",
-          "publishedOn": "2026-11-04T21:19:27.000Z",
-          "wordCount": null,
-          "title": "SpaceX and Tesla Stocks Tumble After Elon Musk-Backed Candidates Lose in Texas",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/us-trade-deficit-september.html",
-          "author": "Ana Swanson",
-          "description": "The gap between U.S. exports and imports, which remained at a relatively high level in September, has defied efforts by President Trump to decrease it with tariffs.",
-          "link": "https://www.nytimes.com/2026/11/04/business/us-trade-deficit-september.html",
-          "publishedOn": "2026-11-04T14:42:20.000Z",
-          "wordCount": 7106,
-          "title": "America’s Trade Deficit Remained Elevated in September",
-          "imageUrl": "https://static01.nyt.com/newsgraphics/images/icons/defaultPromoCrop.png"
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/04/business/dealbook/business-fallout-blue-wave.html",
-          "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
-          "description": "Investors are already picking the winners and the losers after Democrats glided to a landslide victory in the midterm elections.",
-          "link": "https://www.nytimes.com/2026/11/04/business/dealbook/business-fallout-blue-wave.html",
-          "publishedOn": "2026-11-04T13:18:36.000Z",
-          "wordCount": 11048,
-          "title": "The Business Fallout From a Blue Wave",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/04/multimedia/04db-talarico-cqwp/04db-talarico-cqwp-facebookJumbo.jpg"
         }
       ]
     },
@@ -8095,6 +8155,156 @@
       "feedUrl": "https://www.investing.com/rss/news.rss",
       "siteUrl": "https://www.investing.com",
       "articles": [
+        {
+          "id": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398",
+          "publishedOn": "2026-12-04T11:31:33.000Z",
+          "wordCount": null,
+          "title": "European shares struggle for direction on AI doubts",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/LYNXMPEB0K17K_M.jpg",
+            "length": "12252",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/LYNXMPEB0K17K_M.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-80920-in-company-stock-93CH-5066956",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-80920-in-company-stock-93CH-5066956",
+          "publishedOn": "2026-12-04T11:30:59.000Z",
+          "wordCount": null,
+          "title": "Neonc Technologies CEO buys $80,920 in company stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/economy-news/boe-survey-shows-uk-firms-raise-inflation-expectations-and-cut-jobs-faster-5066948",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/economy-news/boe-survey-shows-uk-firms-raise-inflation-expectations-and-cut-jobs-faster-5066948",
+          "publishedOn": "2026-12-04T11:30:10.000Z",
+          "wordCount": null,
+          "title": "BoE survey shows UK firms raise inflation expectations and cut jobs faster",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/LYNXNPEC6B0H9_M.jpg",
+            "length": "30075",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/LYNXNPEC6B0H9_M.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/analyst-ratings/cooper-companies-stock-price-target-cut-by-needham-on-fx-headwinds-weak-guidance-93CH-5066950",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/analyst-ratings/cooper-companies-stock-price-target-cut-by-needham-on-fx-headwinds-weak-guidance-93CH-5066950",
+          "publishedOn": "2026-12-04T11:28:45.000Z",
+          "wordCount": null,
+          "title": "Cooper Companies stock price target cut by Needham on FX headwinds, weak guidance",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+            "length": "212959",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/analyst-ratings/rivian-stock-rating-upgraded-by-morgan-stanley-on-r2-demand-confidence-93CH-5066947",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/analyst-ratings/rivian-stock-rating-upgraded-by-morgan-stanley-on-r2-demand-confidence-93CH-5066947",
+          "publishedOn": "2026-12-04T11:20:54.000Z",
+          "wordCount": null,
+          "title": "Rivian stock rating upgraded by Morgan Stanley on R2 demand confidence",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/Rivian_800x533_L_1622639757.jpg",
+            "length": "48039",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/Rivian_800x533_L_1622639757.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/analyst-ratings/servicetitan-stock-rating-reiterated-by-needham-on-q3-results-max-adoption-93CH-5066946",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/analyst-ratings/servicetitan-stock-rating-reiterated-by-needham-on-q3-results-max-adoption-93CH-5066946",
+          "publishedOn": "2026-12-04T11:20:48.000Z",
+          "wordCount": null,
+          "title": "ServiceTitan stock rating reiterated by Needham on Q3 results, Max adoption",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/sec-filings/amplify-energy-increases-credit-facility-commitments-to-20-million-93CH-5066944",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/sec-filings/amplify-energy-increases-credit-facility-commitments-to-20-million-93CH-5066944",
+          "publishedOn": "2026-12-04T11:20:45.000Z",
+          "wordCount": null,
+          "title": "Amplify Energy increases credit facility commitments to $20 million",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+            "length": "178658",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/analyst-ratings/chargepoint-stock-rating-reiterated-by-oppenheimer-on-ebitda-milestone-93CH-5066945",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/analyst-ratings/chargepoint-stock-rating-reiterated-by-oppenheimer-on-ebitda-milestone-93CH-5066945",
+          "publishedOn": "2026-12-04T11:20:45.000Z",
+          "wordCount": null,
+          "title": "ChargePoint stock rating reiterated by Oppenheimer on EBITDA milestone",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+            "length": "157240",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/sec-filings/tesla-shareholders-approve-directors-executive-pay-and-auditor-at-annual-meeting-93CH-5066940",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/sec-filings/tesla-shareholders-approve-directors-executive-pay-and-auditor-at-annual-meeting-93CH-5066940",
+          "publishedOn": "2026-12-04T11:17:03.000Z",
+          "wordCount": null,
+          "title": "Tesla shareholders approve directors, executive pay, and auditor at annual meeting",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/LYNXMPEE5C00B_M.jpg",
+            "length": "22601",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/LYNXMPEE5C00B_M.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/ptc-therapeutics-director-sells-147-million-in-stock-93CH-5066937",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/ptc-therapeutics-director-sells-147-million-in-stock-93CH-5066937",
+          "publishedOn": "2026-12-04T11:15:46.000Z",
+          "wordCount": null,
+          "title": "Ptc therapeutics director sells $1.47 million in stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+            "length": "212959",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+        },
         {
           "id": "https://www.investing.com/news/insider-trading-news/newmont-ceo-natascha-viljoen-sells-414364-in-company-stock-93CH-5065625",
           "author": "Investing.com",
