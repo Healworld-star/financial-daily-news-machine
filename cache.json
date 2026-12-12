@@ -6,6 +6,96 @@
       "siteUrl": "https://www.bbc.co.uk/news/business",
       "articles": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0",
+          "author": null,
+          "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-12T11:14:55.000Z",
+          "wordCount": 8180,
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo#3",
+          "author": null,
+          "description": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-12T09:17:46.000Z",
+          "wordCount": 8958,
+          "title": "Free kids' Christmas events at 'challenging time'",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5620/live/c70a0690-f55e-11f1-a67a-55122d942ca0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro#3",
+          "author": null,
+          "description": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+          "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-12T09:07:35.000Z",
+          "wordCount": 8355,
+          "title": "Food bank fears closure could lead to shoplifting",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a15/live/e7175b60-f55c-11f1-a67a-55122d942ca0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo#3",
+          "author": null,
+          "description": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+          "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-12T07:05:58.000Z",
+          "wordCount": 8047,
+          "title": "Recycling centre looking to make Christmas more affordable",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba86/live/4b995370-f4ba-11f1-adce-d13ac0b54061.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do#3",
+          "author": null,
+          "description": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
+          "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-12T07:05:38.000Z",
+          "wordCount": 9390,
+          "title": "Mechanics warn social media DIY car repairs can be dangerous",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c88/live/4f7eb890-f5fa-11f1-be2f-bd5c85e46cfc.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
+          "author": null,
+          "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-11T21:49:15.000Z",
+          "wordCount": 9160,
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#0",
+          "author": null,
+          "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-11T13:53:36.000Z",
+          "wordCount": 7598,
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#1",
+          "author": null,
+          "description": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+          "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-11T13:44:53.000Z",
+          "wordCount": 8241,
+          "title": "NHS contract with Palantir to cost three times original estimate",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o#5",
+          "author": null,
+          "description": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
+          "link": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-11T12:29:12.000Z",
+          "wordCount": 7024,
+          "title": "We are championing 'overlooked' independent businesses",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f3dc/live/c6cac590-f55c-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0",
           "author": null,
           "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
@@ -3614,96 +3704,6 @@
           "wordCount": 7357,
           "title": "Burnham says 'win-win' deal can be agreed between UK and EU",
           "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d0be/live/2ecff280-d2f0-11f1-8d86-83eebc838351.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo#0",
-          "author": null,
-          "description": "Experts warn that using AI to enhance property images can go too far and mislead prospective buyers.",
-          "link": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-13T00:13:35.000Z",
-          "wordCount": 9170,
-          "title": "The rise of 'housefishing' - when does using AI go from enhancing to misleading?",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8436/live/9852bb70-d6a6-11f1-b441-2b33b063138f.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c6wy9l859r94o#5",
-          "author": null,
-          "description": "Jensen Huang has resigned from Nvidia as chief financial officer Colette Kress replaces him as an interim boss.",
-          "link": "https://www.bbc.co.uk/news/videos/c6wy9l859r94o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T20:21:03.000Z",
-          "wordCount": 7754,
-          "title": "Jensen Huang has resigned, what's next for Nvidia?",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2aee/live/e199fda0-ded2-11f1-a701-fddedf244c16.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo#2",
-          "author": null,
-          "description": "Within days, Huang's status as a seemingly untouchable figure leading the global tech race has crumbled.",
-          "link": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T17:11:48.000Z",
-          "wordCount": 8608,
-          "title": "The rise and fall of Jensen Huang - how the tech superstar became mired in scandal",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38db/live/e8339120-deb0-11f1-93e1-3b657b665bcf.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o#0",
-          "author": null,
-          "description": "Chief financial officer Colette Kress in in charge of Nvidia for now, but several others are in the frame as potential successors.",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T15:10:32.000Z",
-          "wordCount": 8504,
-          "title": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1381/live/d9f5ab20-de97-11f1-a701-fddedf244c16.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/sounds/play/w3ct9955#5",
-          "author": null,
-          "description": "What can you do to protect your personal date?",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct9955?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T14:30:00.000Z",
-          "wordCount": 7045,
-          "title": "What in the World",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/1024x576/p0g0gjs2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj62p32k90wyo#0",
-          "author": null,
-          "description": "The UK is seeing impressive growth, but will it last?",
-          "link": "https://www.bbc.co.uk/news/articles/cj62p32k90wyo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T13:27:09.000Z",
-          "wordCount": 7012,
-          "title": "Faisal Islam: Why the UK economy is surprisingly resilient",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5d49/live/b6cded90-deb2-11f1-a701-fddedf244c16.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck3rgd429zd5o#0",
-          "author": null,
-          "description": "The UK economy grew by 0.7% in the three months to September, according to official figures.",
-          "link": "https://www.bbc.co.uk/news/articles/ck3rgd429zd5o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T11:20:25.000Z",
-          "wordCount": 8406,
-          "title": "UK economy grows at fastest rate for more than two years",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b029/live/c4ae2930-de89-11f1-b441-2b33b063138f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cw4gnxm0y43po#5",
-          "author": null,
-          "description": "Are branded cold and flu tablets REALLY worth the extra money?",
-          "link": "https://www.bbc.co.uk/news/videos/cw4gnxm0y43po?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T06:17:06.000Z",
-          "wordCount": 7751,
-          "title": "Are branded cold and flu tablets really worth the extra money?",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5283/live/92ef3df0-ddce-11f1-b441-2b33b063138f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckregdvr2y3go#3",
-          "author": null,
-          "description": "Gas bills will increase by about 5% from 1 December, Island Energy announces.",
-          "link": "https://www.bbc.co.uk/news/articles/ckregdvr2y3go?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-12T06:15:36.000Z",
-          "wordCount": 6902,
-          "title": "Gas bills to rise as Middle East turmoil persists",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a768/live/1deef820-dddc-11f1-b865-d17d8611efca.jpg"
         }
       ]
     },
@@ -3718,6 +3718,216 @@
       "feedUrl": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
       "siteUrl": "https://www.nytimes.com/section/business",
       "articles": [
+        {
+          "id": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+          "author": "Ron Lieber",
+          "description": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+          "link": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+          "publishedOn": "2026-12-12T10:01:52.000Z",
+          "wordCount": null,
+          "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+          "author": "Ivan Penn and Brad Plumer",
+          "description": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+          "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+          "publishedOn": "2026-12-12T10:01:52.000Z",
+          "wordCount": null,
+          "title": "The Electrical Grid That Couldn’t Stay Current",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+          "author": "Damien Cave",
+          "description": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+          "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+          "publishedOn": "2026-12-12T10:01:37.000Z",
+          "wordCount": null,
+          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+          "author": "Rebecca F. Elliott",
+          "description": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+          "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+          "publishedOn": "2026-12-12T10:01:04.000Z",
+          "wordCount": null,
+          "title": "Iran War Could Usher in a New Energy World Order",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+          "author": "Aishvarya Kavi",
+          "description": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+          "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+          "publishedOn": "2026-12-12T10:00:09.000Z",
+          "wordCount": null,
+          "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "author": "Isabella Kwai and Karla Adam",
+          "description": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+          "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "publishedOn": "2026-12-12T09:02:33.000Z",
+          "wordCount": null,
+          "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+          "author": "Ivan Penn and Rebecca F. Elliott",
+          "description": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
+          "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+          "publishedOn": "2026-12-12T01:42:15.000Z",
+          "wordCount": null,
+          "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+          "author": "Tariq Panja and Ken Belson",
+          "description": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+          "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+          "publishedOn": "2026-12-11T22:39:04.000Z",
+          "wordCount": null,
+          "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+          "author": "Sapna Maheshwari and Benjamin Mullin",
+          "description": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+          "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+          "publishedOn": "2026-12-11T22:35:58.000Z",
+          "wordCount": null,
+          "title": "Inside the Tumult at New York Public Radio",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+          "author": "Tony Romm and Rebecca Davis O’Brien",
+          "description": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+          "link": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+          "publishedOn": "2026-12-11T22:01:55.000Z",
+          "wordCount": null,
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "author": "Vikas Bajaj, Jason Karaian and Joe Rennison",
+          "description": "Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.",
+          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "publishedOn": "2026-12-11T21:17:50.000Z",
+          "wordCount": null,
+          "title": "Oil Prices Drop to Lowest Level in Months",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+          "author": "Ian Austen",
+          "description": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+          "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+          "publishedOn": "2026-12-11T18:38:08.000Z",
+          "wordCount": null,
+          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+          "author": "Tony Romm",
+          "description": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.",
+          "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+          "publishedOn": "2026-12-11T18:29:48.000Z",
+          "wordCount": null,
+          "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+          "author": "Tony Romm and Colby Smith",
+          "description": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
+          "link": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+          "publishedOn": "2026-12-11T18:14:15.000Z",
+          "wordCount": null,
+          "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+          "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
+          "description": "A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.",
+          "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+          "publishedOn": "2026-12-11T17:56:09.000Z",
+          "wordCount": null,
+          "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+          "author": "Natasha Singer and Dana Goldstein",
+          "description": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
+          "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+          "publishedOn": "2026-12-11T16:36:22.000Z",
+          "wordCount": null,
+          "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
+          "author": "Benjamin Mullin and Sapna Maheshwari",
+          "description": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
+          "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
+          "publishedOn": "2026-12-11T16:29:23.000Z",
+          "wordCount": null,
+          "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
+          "author": "Ceylan Yeğinsu",
+          "description": "Over the past decade, the popular cruise ship company committed thousands of offenses.",
+          "link": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
+          "publishedOn": "2026-12-11T15:55:49.000Z",
+          "wordCount": null,
+          "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+          "author": "Eshe Nelson",
+          "description": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+          "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+          "publishedOn": "2026-12-11T15:53:44.000Z",
+          "wordCount": null,
+          "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+          "author": "Alan Rappeport",
+          "description": "The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.",
+          "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+          "publishedOn": "2026-12-11T14:32:03.000Z",
+          "wordCount": null,
+          "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
+          "author": "Ann Carrns",
+          "description": "People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.",
+          "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
+          "publishedOn": "2026-12-11T14:00:05.000Z",
+          "wordCount": null,
+          "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
           "author": "The New York Times",
@@ -8257,196 +8467,6 @@
           "wordCount": null,
           "title": "Huang and Lutnick Summoned to Testify Before Congress",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/world/asia/nvidia-ceo-huang-ai-memes.html",
-          "author": "Zane Irwin",
-          "description": "The revelations surrounding Jensen Huang, who resigned from Nvidia over extramarital affairs, inspired social media posts using the very technology his company helped develop.",
-          "link": "https://www.nytimes.com/2026/11/12/world/asia/nvidia-ceo-huang-ai-memes.html",
-          "publishedOn": "2026-11-12T22:54:19.000Z",
-          "wordCount": null,
-          "title": "Nvidia Scandal Unleashes a Flood of AI-Generated Memes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/live/2026/11/12/business/nvidia-jensen-huang-resigns/heres-the-latest",
-          "author": "Tripp Mickle and Maggie Haberman",
-          "description": "",
-          "link": "https://www.nytimes.com/live/2026/11/12/business/nvidia-jensen-huang-resigns/heres-the-latest",
-          "publishedOn": "2026-11-12T22:16:10.000Z",
-          "wordCount": 30814,
-          "title": "Here’s the latest.",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/12/multimedia/12biz-promo-200-fhmc/12biz-promo-200-fhmc-facebookJumbo.jpg"
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/nvidia-stock-price-jensen-huang-ceo-affair.html",
-          "author": "Aruni Soni, Eshe Nelson and Jason Karaian",
-          "description": "News that the chipmaker’s chief executive, Jensen Huang, resigned drove Nvidia’s stock down, though the broader market rose slightly.",
-          "link": "https://www.nytimes.com/2026/11/12/business/nvidia-stock-price-jensen-huang-ceo-affair.html",
-          "publishedOn": "2026-11-12T21:15:17.000Z",
-          "wordCount": null,
-          "title": "Nvidia Stock Tumbles After Jensen Huang Resigns as CEO",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/economy/jensen-huang-economy-nvidia-ai.html",
-          "author": "Ben Casselman",
-          "description": "Nvidia’s ousted leader was a unique rhetorical and financial booster for investments that are driving economic growth.",
-          "link": "https://www.nytimes.com/2026/11/12/business/economy/jensen-huang-economy-nvidia-ai.html",
-          "publishedOn": "2026-11-12T21:05:50.000Z",
-          "wordCount": null,
-          "title": "Jensen Huang, Nvidia’s Ousted CEO, Was the Face of the A.I. Boom Powering the U.S. Economy",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/spacex-data-center.html",
-          "author": "Grace Kay",
-          "description": "Elon Musk’s rocket and artificial intelligence company has spent billions to develop the giant warehouses full of computer servers that power the technology.",
-          "link": "https://www.nytimes.com/2026/11/12/business/spacex-data-center.html",
-          "publishedOn": "2026-11-12T19:45:26.000Z",
-          "wordCount": null,
-          "title": "SpaceX Plans $74 Billion Investment to Build Data Centers in Texas and Arizona",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/mortgage-rates-home-sales-housing-market.html",
-          "author": "Gregory Schmidt",
-          "description": "The average 30-year, fixed-rate home loan fell slightly, to 7.11 percent, pushing buyers and sellers to the sidelines until conditions improve.",
-          "link": "https://www.nytimes.com/2026/11/12/business/mortgage-rates-home-sales-housing-market.html",
-          "publishedOn": "2026-11-12T19:42:30.000Z",
-          "wordCount": null,
-          "title": "Mortgage Rates Remain High as Affordability Challenges Persist",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html",
-          "author": "Paul Mozur",
-          "description": "In a statement, Singapore said it held Alice Huang’s passport months after President Trump was briefed that she was a spy.",
-          "link": "https://www.nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html",
-          "publishedOn": "2026-11-12T19:19:40.000Z",
-          "wordCount": null,
-          "title": "Singapore Says US Not Helpful on Investigation Into Alice Huang and Megaspeed",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/nvidia-colette-kress-jensen-huang.html",
-          "author": "Adam Satariano and Kalley Huang",
-          "description": "Ms. Kress, the company’s chief financial officer, joined Nvidia in 2013.",
-          "link": "https://www.nytimes.com/2026/11/12/business/nvidia-colette-kress-jensen-huang.html",
-          "publishedOn": "2026-11-12T18:54:12.000Z",
-          "wordCount": null,
-          "title": "Who Is Colette Kress, the Interim Nvidia CEO Replacing Jensen Huang?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/economy/fed-warsh-october.html",
-          "author": "Colby Smith",
-          "description": "The shift to a strategy meeting next October is just the first step in a broader plan by Kevin M. Warsh, the chairman of the Federal Reserve, to change how the central bank operates.",
-          "link": "https://www.nytimes.com/2026/11/12/business/economy/fed-warsh-october.html",
-          "publishedOn": "2026-11-12T18:51:05.000Z",
-          "wordCount": null,
-          "title": "Fed Will Not Hold Policy Vote at October 2027 Meeting",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/insider/nyt-journalism-ai.html",
-          "author": "Chloe W. Shakin",
-          "description": "New York Times journalists want to answer your questions about how we’re using artificial intelligence in our report.",
-          "link": "https://www.nytimes.com/2026/11/12/insider/nyt-journalism-ai.html",
-          "publishedOn": "2026-11-12T18:05:44.000Z",
-          "wordCount": null,
-          "title": "What Do You Want to Know About New York Times Journalism and A.I.?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/nvidia-jensen-huang-affairs-timeline.html",
-          "author": "Ali Watkins",
-          "description": "News of the Nvidia co-founder’s relationship with a suspected Chinese spy, and his affair with an executive who reports to him, prompted his exit from the multi-trillion-dollar company.",
-          "link": "https://www.nytimes.com/2026/11/12/business/nvidia-jensen-huang-affairs-timeline.html",
-          "publishedOn": "2026-11-12T18:04:05.000Z",
-          "wordCount": null,
-          "title": "Jensen Huang’s Affairs That Upended Nvidia: Timeline of Events",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/technology/jensen-huang-philanthropy-nvidia.html",
-          "author": "Theodore Schleifer",
-          "description": "Mr. Huang, the company’s co-founder, and his wife oversee a charitable foundation with about $9 billion in assets.",
-          "link": "https://www.nytimes.com/2026/11/12/technology/jensen-huang-philanthropy-nvidia.html",
-          "publishedOn": "2026-11-12T17:26:06.000Z",
-          "wordCount": null,
-          "title": "Jensen Huang’s Resignation From Nvidia Could Complicate Billions in Philanthropic Giving",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/technology/voters-data-centers-construction.html",
-          "author": "Karen Weise",
-          "description": "Big technology companies saw the tide turn against their giant A.I. projects, but they have the means to weather delays.",
-          "link": "https://www.nytimes.com/2026/11/12/technology/voters-data-centers-construction.html",
-          "publishedOn": "2026-11-12T14:42:23.000Z",
-          "wordCount": null,
-          "title": "Data Centers Will Continue to Be Built, Despite Midterm Elections",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/travel/turkish-airlines-flight-delay-hotel-refund.html",
-          "author": "Seth Kugel",
-          "description": "Turkish Airlines tried to wiggle out of paying for a passenger’s $512 overnight stay after a stomach-churning malfunction forced it to cancel a flight in Denver.",
-          "link": "https://www.nytimes.com/2026/11/12/travel/turkish-airlines-flight-delay-hotel-refund.html",
-          "publishedOn": "2026-11-12T14:31:56.000Z",
-          "wordCount": null,
-          "title": "Help! A Broken Toilet Grounded My Plane, and the Airline Won’t Cover a Hotel.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/us/politics/kalshi-commodity-futures-stocks.html",
-          "author": "Sharon LaFraniere, David Yaffe-Bellany and Lauren McCarthy",
-          "description": "After a federal regulator allowed wagering on stocks and cryptocurrencies, two powerful trading clearinghouses filed lawsuits saying traders would not be properly protected.",
-          "link": "https://www.nytimes.com/2026/11/12/us/politics/kalshi-commodity-futures-stocks.html",
-          "publishedOn": "2026-11-12T14:23:52.000Z",
-          "wordCount": null,
-          "title": "Want to Short a Stock? Kalshi and C.T.F.C. Allow It as ‘Perpetual Trades.’",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/dealbook/wall-street-nvidia-huang-spy.html",
-          "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
-          "description": "The company’s board is weighing the fate of its chief executive. Silicon Valley and Washington are steeling themselves for life without him.",
-          "link": "https://www.nytimes.com/2026/11/12/business/dealbook/wall-street-nvidia-huang-spy.html",
-          "publishedOn": "2026-11-12T13:14:39.000Z",
-          "wordCount": null,
-          "title": "Wall Street Sees the Writing on the Wall for Jensen Huang",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/12/business/softbank-nvidia-agile-robots.html",
-          "author": "James Paton",
-          "description": "Agile Robots plans to expand in the United States and increase production in Europe after raising funds in a round led by SoftBank.",
-          "link": "https://www.nytimes.com/2026/11/12/business/softbank-nvidia-agile-robots.html",
-          "publishedOn": "2026-11-12T05:45:05.000Z",
-          "wordCount": null,
-          "title": "Tech Giants Invest in German Robotics Start-Up at $8.5 Billion Valuation",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/11/business/nvidia-stock-jensen-huang-ceo.html",
-          "author": "Michael Corkery and Jason Karaian",
-          "description": "News of the board’s deliberations about Jensen Huang’s job drove Nvidia’s stock down more than 8 percent in after-hours trading.",
-          "link": "https://www.nytimes.com/2026/11/11/business/nvidia-stock-jensen-huang-ceo.html",
-          "publishedOn": "2026-11-12T02:40:15.000Z",
-          "wordCount": null,
-          "title": "Nvidia’s Stock Price Plummets as Board Is Said to Consider Jensen Huang, CEO’s, Future",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
-          "author": "Ryan Mac, Tripp Mickle and Georgia Gee",
-          "description": "Mr. Huang, Nvidia’s chief executive, is already facing scrutiny over an affair with a Chinese businesswoman who U.S. intelligence determined was a Chinese spy.",
-          "link": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
-          "publishedOn": "2026-11-12T01:57:34.000Z",
-          "wordCount": null,
-          "title": "Jensen Huang Said to Have Had Relationship With Nvidia Executive Who Reports to Him",
-          "imageUrl": null
         }
       ]
     },
@@ -8455,6 +8475,156 @@
       "feedUrl": "https://www.investing.com/rss/news.rss",
       "siteUrl": "https://www.investing.com",
       "articles": [
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/mondelez-evp-gustavo-carlos-valle-sells-989849-in-company-stock-93CH-5083505",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/mondelez-evp-gustavo-carlos-valle-sells-989849-in-company-stock-93CH-5083505",
+          "publishedOn": "2026-12-12T12:01:24.000Z",
+          "wordCount": null,
+          "title": "Mondelez evp Gustavo Carlos Valle sells $989,849 in company stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/xpo-chief-executive-mario-harik-sells-379760-in-company-stock-93CH-5083504",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/xpo-chief-executive-mario-harik-sells-379760-in-company-stock-93CH-5083504",
+          "publishedOn": "2026-12-12T12:01:02.000Z",
+          "wordCount": null,
+          "title": "XPO chief executive Mario Harik sells $379,760 in company stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+            "length": "157240",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/anthropics-first-major-investor-calls-for-pause-on-training-new-ai-models--ft-5083485",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/anthropics-first-major-investor-calls-for-pause-on-training-new-ai-models--ft-5083485",
+          "publishedOn": "2026-12-12T11:53:22.000Z",
+          "wordCount": null,
+          "title": "Anthropic’s first major investor calls for pause on training new AI models - FT",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
+            "length": "8650",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/arrow-financial-officer-buys-84228-in-company-stock-93CH-5083494",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/arrow-financial-officer-buys-84228-in-company-stock-93CH-5083494",
+          "publishedOn": "2026-12-12T11:46:03.000Z",
+          "wordCount": null,
+          "title": "Arrow Financial officer buys $84,228 in company stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
+            "length": "150078",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+          "publishedOn": "2026-12-12T11:36:18.000Z",
+          "wordCount": null,
+          "title": "China summons GM, other US automakers over connected-vehicle security bill",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBB090_L.jpg",
+            "length": "78836",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBB090_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
+          "publishedOn": "2026-12-12T11:31:17.000Z",
+          "wordCount": null,
+          "title": "WisdomTree officer sells $40,950 in common stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg",
+            "length": "73635",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+          "publishedOn": "2026-12-12T11:18:19.000Z",
+          "wordCount": null,
+          "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBB08J_L.jpg",
+            "length": "49133",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBB08J_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
+          "publishedOn": "2026-12-12T11:16:07.000Z",
+          "wordCount": null,
+          "title": "Vivmark residential director sells $6.55 million in stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
+          "publishedOn": "2026-12-12T11:10:31.000Z",
+          "wordCount": null,
+          "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg",
+            "length": "178658",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+          "publishedOn": "2026-12-12T11:04:03.000Z",
+          "wordCount": null,
+          "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEI4T0B7_L.jpg",
+            "length": "78643",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI4T0B7_L.jpg"
+        },
         {
           "id": "https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-bionano-genomics-stock-price-target-to-3-on-dilution-93CH-5081803",
           "author": "Investing.com",
@@ -12804,156 +12974,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMAC04X_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-dalba-global-posts-record-q3-but-stock-falls-14-on-miss-93CH-5020306",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-dalba-global-posts-record-q3-but-stock-falls-14-on-miss-93CH-5020306",
-          "publishedOn": "2026-11-12T04:05:17.000Z",
-          "wordCount": null,
-          "title": "Earnings call transcript: d’Alba Global posts record Q3, but stock falls 14% on miss",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-            "length": "18557",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/company-news/epr-properties-prices-500m-convertible-notes-offering-93CH-5020303",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/company-news/epr-properties-prices-500m-convertible-notes-offering-93CH-5020303",
-          "publishedOn": "2026-11-12T04:04:36.000Z",
-          "wordCount": null,
-          "title": "EPR Properties prices $500M convertible notes offering",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/LYNXMPEM1118Q_1200_L.jpg",
-            "length": "120863",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/LYNXMPEM1118Q_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/nextdoor-chief-accounting-officer-sells-375940-in-nxdr-class-a-shares-93CH-5020301",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/nextdoor-chief-accounting-officer-sells-375940-in-nxdr-class-a-shares-93CH-5020301",
-          "publishedOn": "2026-11-12T04:01:19.000Z",
-          "wordCount": null,
-          "title": "Nextdoor chief accounting officer sells $375,940 in NXDR class A shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-            "length": "92235",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/pegasystems-svp-chief-accounting-officer-sells-36677-in-stock-93CH-5020300",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/pegasystems-svp-chief-accounting-officer-sells-36677-in-stock-93CH-5020300",
-          "publishedOn": "2026-11-12T04:01:14.000Z",
-          "wordCount": null,
-          "title": "Pegasystems SVP, chief accounting officer sells $36,677 in stock",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-            "length": "114383",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-312840-in-company-stock-93CH-5020299",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-312840-in-company-stock-93CH-5020299",
-          "publishedOn": "2026-11-12T04:01:04.000Z",
-          "wordCount": null,
-          "title": "Riskified director Erez Shachar sells $312,840 in company stock",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/EidoGalco-FounderCEOofRiskified_800x533_L_1625476794.jpg",
-            "length": "33966",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/EidoGalco-FounderCEOofRiskified_800x533_L_1625476794.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/forex-news/asia-fx-holds-losses-as-dollar-hits-19mth-high-yen-nears-160-5020289",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/forex-news/asia-fx-holds-losses-as-dollar-hits-19mth-high-yen-nears-160-5020289",
-          "publishedOn": "2026-11-12T03:55:17.000Z",
-          "wordCount": null,
-          "title": "Asia FX holds losses as dollar hits 19-mth high; yen nears 160",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/LYNXNPEB6N142_M.jpg",
-            "length": "20069",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/LYNXNPEB6N142_M.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/stock-market-news/us-finalizing-rule-to-block-chinas-remote-ai-chip-access-the-information-5020288",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/stock-market-news/us-finalizing-rule-to-block-chinas-remote-ai-chip-access-the-information-5020288",
-          "publishedOn": "2026-11-12T03:52:15.000Z",
-          "wordCount": null,
-          "title": "U.S. finalizing rule to block China’s remote AI chip access- The Information",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4I1BN_L.jpg",
-            "length": "22542",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4I1BN_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/stock-market-news/senior-us-democratic-senators-urge-administration-to-preserve-nvidia-export-records-amid-china-security-concerns-5020284",
-          "author": "Reuters",
-          "description": "",
-          "link": "https://www.investing.com/news/stock-market-news/senior-us-democratic-senators-urge-administration-to-preserve-nvidia-export-records-amid-china-security-concerns-5020284",
-          "publishedOn": "2026-11-12T03:48:21.000Z",
-          "wordCount": null,
-          "title": "Senior US Democratic senators urge administration to preserve Nvidia export records amid China security concerns",
-          "enclosure": {
-            "url": "https://content-media.investing.com/trkd-images/LYNXNPEMAB065_L.jpg",
-            "length": "41096",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMAB065_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/uipath-cpo--cto-raghavendra-malpani-sells-136-million-in-stock-93CH-5020283",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/uipath-cpo--cto-raghavendra-malpani-sells-136-million-in-stock-93CH-5020283",
-          "publishedOn": "2026-11-12T03:46:15.000Z",
-          "wordCount": null,
-          "title": "UiPath CPO & CTO Raghavendra Malpani sells $1.36 million in stock",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
-            "length": "128832",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/limbach-evp-jay-sharp-sells-255769-in-company-shares-93CH-5020282",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/limbach-evp-jay-sharp-sells-255769-in-company-shares-93CH-5020282",
-          "publishedOn": "2026-11-12T03:46:10.000Z",
-          "wordCount": null,
-          "title": "Limbach evp Jay Sharp sells $255,769 in company shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
-            "length": "150078",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
         }
       ]
     },
