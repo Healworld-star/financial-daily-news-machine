@@ -2,10 +2,520 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://healworld-star.github.io/financial-daily-news-machine/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T11:05:43.427Z</updated>
+    <updated>2026-12-15T17:06:38.800Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://healworld-star.github.io/financial-daily-news-machine/index.html"/>
     <link rel="self" href="https://healworld-star.github.io/financial-daily-news-machine/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Plane Collision at JFK Airport Leaves at Least 3 Injured]]></title>
+        <id>https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html"/>
+        <updated>2026-12-15T16:55:48.000Z</updated>
+        <summary type="html"><![CDATA[The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.]]></summary>
+        <author>
+            <name>Yan Zhuang, Qasim Nauman and Claire Moses</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[F.D.A. Approves Blood Test for Detecting Cancer]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"/>
+        <updated>2026-12-15T16:47:20.000Z</updated>
+        <summary type="html"><![CDATA[The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.]]></summary>
+        <author>
+            <name>Rebecca Robbins and Gina Kolata</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
+        <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T16:46:39.000Z</updated>
+        <summary type="html"><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
+        <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo#3</id>
+        <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T16:46:39.000Z</updated>
+        <summary type="html"><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BofA’s top 5 US semiconductor picks for 2027]]></title>
+        <id>https://www.investing.com/news/stock-market-news/bofas-top-5-us-semiconductor-picks-for-2027-5087953</id>
+        <link href="https://www.investing.com/news/stock-market-news/bofas-top-5-us-semiconductor-picks-for-2027-5087953"/>
+        <updated>2026-12-15T16:44:40.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Canada’s Carney says he won’t make ’bad deal’ with US]]></title>
+        <id>https://www.investing.com/news/commodities-news/canadas-carney-says-he-wont-make-bad-deal-with-us-5087653</id>
+        <link href="https://www.investing.com/news/commodities-news/canadas-carney-says-he-wont-make-bad-deal-with-us-5087653"/>
+        <updated>2026-12-15T16:43:02.000Z</updated>
+        <author>
+            <name>Reuters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Earnings call transcript: Ark Restaurants posts mixed Q4 2026 update as costs bite]]></title>
+        <id>https://www.investing.com/news/transcripts/earnings-call-transcript-ark-restaurants-posts-mixed-q4-2026-update-as-costs-bite-93CH-5087952</id>
+        <link href="https://www.investing.com/news/transcripts/earnings-call-transcript-ark-restaurants-posts-mixed-q4-2026-update-as-costs-bite-93CH-5087952"/>
+        <updated>2026-12-15T16:42:54.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pfizer forecasts downbeat 2027 as it faces steep patent cliff]]></title>
+        <id>https://www.investing.com/news/stock-market-news/pfizer-forecasts-2027-profit-below-expectations-5087120</id>
+        <link href="https://www.investing.com/news/stock-market-news/pfizer-forecasts-2027-profit-below-expectations-5087120"/>
+        <updated>2026-12-15T16:42:29.000Z</updated>
+        <author>
+            <name>Reuters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Disc Medicine stock rises as bitopertin meets Phase 3 trial endpoints]]></title>
+        <id>https://www.investing.com/news/stock-market-news/disc-medicine-stock-rises-as-bitopertin-meets-phase-3-trial-endpoints-5087951</id>
+        <link href="https://www.investing.com/news/stock-market-news/disc-medicine-stock-rises-as-bitopertin-meets-phase-3-trial-endpoints-5087951"/>
+        <updated>2026-12-15T16:42:28.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Albertsons stock hits 52-week low at $10.85]]></title>
+        <id>https://www.investing.com/news/company-news/albertsons-stock-hits-52week-low-at-1085-93CH-5087950</id>
+        <link href="https://www.investing.com/news/company-news/albertsons-stock-hits-52week-low-at-1085-93CH-5087950"/>
+        <updated>2026-12-15T16:41:02.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Worthington Enterprises declares $0.20 quarterly dividend]]></title>
+        <id>https://www.investing.com/news/company-news/worthington-enterprises-declares-020-quarterly-dividend-93CH-5087949</id>
+        <link href="https://www.investing.com/news/company-news/worthington-enterprises-declares-020-quarterly-dividend-93CH-5087949"/>
+        <updated>2026-12-15T16:40:27.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BlackBerry stock rises after winning FIPS 140-3 quantum encryption nod]]></title>
+        <id>https://www.investing.com/news/stock-market-news/blackberry-stock-rises-after-winning-fips-1403-quantum-encryption-nod-5087948</id>
+        <link href="https://www.investing.com/news/stock-market-news/blackberry-stock-rises-after-winning-fips-1403-quantum-encryption-nod-5087948"/>
+        <updated>2026-12-15T16:38:08.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New York Times signs expanded AI content deal with Google]]></title>
+        <id>https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664</id>
+        <link href="https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"/>
+        <updated>2026-12-15T16:37:44.000Z</updated>
+        <author>
+            <name>Reuters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says]]></title>
+        <id>https://www.investing.com/news/stock-market-news/mazda-recalls-more-than-142000-us-vehicles-over-takata-air-bag-rupture-risk-nhtsa-says-5086786</id>
+        <link href="https://www.investing.com/news/stock-market-news/mazda-recalls-more-than-142000-us-vehicles-over-takata-air-bag-rupture-risk-nhtsa-says-5086786"/>
+        <updated>2026-12-15T16:37:26.000Z</updated>
+        <author>
+            <name>Reuters</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Families rethink festive spend as budgets tighten]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cqkgr59pvznjo#3</id>
+        <link href="https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:59:28.000Z</updated>
+        <summary type="html"><![CDATA[Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html"/>
+        <updated>2026-12-15T15:44:03.000Z</updated>
+        <summary type="html"><![CDATA[Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.]]></summary>
+        <author>
+            <name>Evan Gorelick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The U.S. Has the Chips but China Controls the Robots]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"/>
+        <updated>2026-12-15T15:37:58.000Z</updated>
+        <summary type="html"><![CDATA[In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.]]></summary>
+        <author>
+            <name>Alexandra Stevenson and Murphy Zhao</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mis-sold car finance scheme scrapped - what happens now?]]></title>
+        <id>https://www.bbc.co.uk/news/videos/c94gn1206y08o#3</id>
+        <link href="https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:22:51.000Z</updated>
+        <summary type="html"><![CDATA[Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mis-sold car finance scheme scrapped - what happens now?]]></title>
+        <id>https://www.bbc.co.uk/news/videos/c94gn1206y08o#5</id>
+        <link href="https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:22:51.000Z</updated>
+        <summary type="html"><![CDATA[Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet the supermarket bargain hunters doing Christmas dinner for under £20]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:14:24.000Z</updated>
+        <summary type="html"><![CDATA[As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet the supermarket bargain hunters doing Christmas dinner for under £20]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo#3</id>
+        <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:14:24.000Z</updated>
+        <summary type="html"><![CDATA[As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo#1</id>
+        <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T15:06:25.000Z</updated>
+        <summary type="html"><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla's self-driving system approved for whole of EU]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T14:06:38.000Z</updated>
+        <summary type="html"><![CDATA[Tesla says the approval is a "positive step towards UK release" of the technology, but campaigners have raised safety concerns.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html"/>
+        <updated>2026-12-15T14:01:23.000Z</updated>
+        <summary type="html"><![CDATA[Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.]]></summary>
+        <author>
+            <name>Michael Hirschorn</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Outage Affects Cloud Services, a Month After Major Disruption]]></title>
+        <id>https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"/>
+        <updated>2026-12-15T13:59:20.000Z</updated>
+        <summary type="html"><![CDATA[Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.]]></summary>
+        <author>
+            <name>Claire Moses</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Water firms to cut bills by £209m over poor performance, Ofwat says]]></title>
+        <id>https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T13:46:54.000Z</updated>
+        <summary type="html"><![CDATA[Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
+        <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o#1</id>
+        <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T13:31:51.000Z</updated>
+        <summary type="html"><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
+        <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T13:07:23.000Z</updated>
+        <summary type="html"><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is Oracle’s Good News Enough to Bolster the A.I. Rally?]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html"/>
+        <updated>2026-12-15T13:05:17.000Z</updated>
+        <summary type="html"><![CDATA[The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.]]></summary>
+        <author>
+            <name>Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability]]></title>
+        <id>https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html"/>
+        <updated>2026-12-15T13:00:06.000Z</updated>
+        <summary type="html"><![CDATA[The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.]]></summary>
+        <author>
+            <name>Michael Paulson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Airport Strikes in Europe: What to Know About Potential Delays and Cancellations]]></title>
+        <id>https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html"/>
+        <updated>2026-12-15T10:01:31.000Z</updated>
+        <summary type="html"><![CDATA[Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.]]></summary>
+        <author>
+            <name>Tariro Mzezewa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Small Factories Struggle to Meet Defense Department Cyber Standards]]></title>
+        <id>https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html"/>
+        <updated>2026-12-15T10:01:20.000Z</updated>
+        <summary type="html"><![CDATA[Manufacturers are prime targets for hackers. The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.]]></summary>
+        <author>
+            <name>Farah Stockman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.]]></title>
+        <id>https://www.nytimes.com/2026/12/15/travel/ai-booking.html</id>
+        <link href="https://www.nytimes.com/2026/12/15/travel/ai-booking.html"/>
+        <updated>2026-12-15T10:00:52.000Z</updated>
+        <summary type="html"><![CDATA[Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?]]></summary>
+        <author>
+            <name>Ryley Ober</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pay growth fails to outstrip price rises for first time in more than three years]]></title>
+        <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T08:44:20.000Z</updated>
+        <summary type="html"><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What to Expect From Trump and Xi’s Next Meeting]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html"/>
+        <updated>2026-12-15T08:13:14.000Z</updated>
+        <summary type="html"><![CDATA[President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.]]></summary>
+        <author>
+            <name>Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US signs trade deals with Vietnam and India at G20]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#1</id>
+        <link href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T04:05:57.000Z</updated>
+        <summary type="html"><![CDATA[Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"/>
+        <updated>2026-12-15T03:32:34.000Z</updated>
+        <summary type="html"><![CDATA[Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.]]></summary>
+        <author>
+            <name>Lauren Hirsch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[States Sue Federal Regulator Over New Prediction Market Rule]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"/>
+        <updated>2026-12-15T02:31:28.000Z</updated>
+        <summary type="html"><![CDATA[In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.]]></summary>
+        <author>
+            <name>Lauren McCarthy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[China Wants to Encourage Spending, but Consumers Are Holding Back]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"/>
+        <updated>2026-12-15T02:28:49.000Z</updated>
+        <summary type="html"><![CDATA[The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.]]></summary>
+        <author>
+            <name>Murphy Zhao and Alexandra Stevenson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[First major redesign of euro banknotes revealed]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o#1</id>
+        <link href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T02:21:05.000Z</updated>
+        <summary type="html"><![CDATA[Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Will the Nvidia scandal help rival chip makers?]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cr8682j969d2o#0</id>
+        <link href="https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-15T00:03:13.000Z</updated>
+        <summary type="html"><![CDATA[With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Internet Is Losing Its Mind Over This Bucket]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html"/>
+        <updated>2026-12-14T23:35:46.000Z</updated>
+        <summary type="html"><![CDATA[It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.]]></summary>
+        <author>
+            <name>Victor Mather</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump Media Shareholders Approve Merger With Nuclear Fusion Company]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"/>
+        <updated>2026-12-14T22:29:21.000Z</updated>
+        <summary type="html"><![CDATA[President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.]]></summary>
+        <author>
+            <name>Matthew Goldstein</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Business Daily]]></title>
+        <id>https://www.bbc.co.uk/sounds/play/w3ct8gry#5</id>
+        <link href="https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-14T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Billions are left unspent on gift cards worldwide. But who profits?]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cash in Europe Gets a Makeover: It’s Gone to the Birds.]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html"/>
+        <updated>2026-12-14T21:25:55.000Z</updated>
+        <summary type="html"><![CDATA[The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.]]></summary>
+        <author>
+            <name>Aruni Soni</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?]]></title>
+        <id>https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html"/>
+        <updated>2026-12-14T18:07:08.000Z</updated>
+        <summary type="html"><![CDATA[Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.]]></summary>
+        <author>
+            <name>Jan Hoffman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+        <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o#1</id>
+        <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-14T17:52:09.000Z</updated>
+        <summary type="html"><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Deepening Challenges Facing A.I. Data Center Companies]]></title>
+        <id>https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"/>
+        <updated>2026-12-14T16:04:10.000Z</updated>
+        <summary type="html"><![CDATA[Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.]]></summary>
+        <author>
+            <name>Cory Weinberg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[G.M. and Ford Race to Try to Catch Up to China on Batteries]]></title>
+        <id>https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html</id>
+        <link href="https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"/>
+        <updated>2026-12-14T15:49:50.000Z</updated>
+        <summary type="html"><![CDATA[The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.]]></summary>
+        <author>
+            <name>Jack Ewing and Sarah Rice</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trade wars, real wars and the economics of the G20]]></title>
+        <id>https://www.bbc.co.uk/news/videos/c6regrpnyv11o#1</id>
+        <link href="https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-14T15:44:55.000Z</updated>
+        <summary type="html"><![CDATA[From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trade wars, real wars and the economics of the G20]]></title>
+        <id>https://www.bbc.co.uk/news/videos/c6regrpnyv11o#5</id>
+        <link href="https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-14T15:44:55.000Z</updated>
+        <summary type="html"><![CDATA[From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What's happening with BP's sell-off in the North Sea?]]></title>
+        <id>https://www.bbc.co.uk/news/videos/cm5y15w1x743o#5</id>
+        <link href="https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-14T14:38:35.000Z</updated>
+        <summary type="html"><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?]]></summary>
+        <author>
+            <name>BBC News</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How a Tiny Chip Became America’s Biggest Weapon]]></title>
         <id>https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html</id>
@@ -10976,166 +11486,6 @@ I’m curious about the general tradeoffs. Thanks.
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Trump’s minerals push has yet to loosen China’s grip ahead of Xi talks]]></title>
-        <id>https://www.investing.com/news/stock-market-news/analysistrumps-minerals-push-has-yet-to-loosen-chinas-grip-ahead-of-xi-talks-5027826</id>
-        <link href="https://www.investing.com/news/stock-market-news/analysistrumps-minerals-push-has-yet-to-loosen-chinas-grip-ahead-of-xi-talks-5027826"/>
-        <updated>2026-11-16T03:06:35.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Investors sue chip giant Intel after 29% stock plunge]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cw62p42p288do#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/cw62p42p288do?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-16T03:04:01.000Z</updated>
-        <summary type="html"><![CDATA[A proposed class action says Intel hid the impact of slowing sales, inflating its shares.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[China’s new home prices fall again in October; slowest annual decline in almost a year]]></title>
-        <id>https://www.investing.com/news/economic-indicators/drop-in-chinas-new-home-prices-narrows-to-11month-low-5028306</id>
-        <link href="https://www.investing.com/news/economic-indicators/drop-in-chinas-new-home-prices-narrows-to-11month-low-5028306"/>
-        <updated>2026-11-16T03:00:25.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Asian chip stocks slide ahead of Nvidia earnings]]></title>
-        <id>https://www.investing.com/news/stock-market-news/asian-chip-stocks-slide-ahead-of-nvidia-earnings-5028327</id>
-        <link href="https://www.investing.com/news/stock-market-news/asian-chip-stocks-slide-ahead-of-nvidia-earnings-5028327"/>
-        <updated>2026-11-16T02:57:30.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Boeing-Lockheed rocket fails after liftoff, destroys 40 Amazon satellites]]></title>
-        <id>https://www.investing.com/news/stock-market-news/boeinglockheed-rocket-fails-after-liftoff-destroys-40-amazon-satellites-93CH-5028326</id>
-        <link href="https://www.investing.com/news/stock-market-news/boeinglockheed-rocket-fails-after-liftoff-destroys-40-amazon-satellites-93CH-5028326"/>
-        <updated>2026-11-16T02:52:26.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Hope shares fall to 15-week low as quarterly coal output drops 9.8%]]></title>
-        <id>https://www.investing.com/news/stock-market-news/new-hope-shares-fall-to-15week-low-as-quarterly-coal-output-drops-98-5028325</id>
-        <link href="https://www.investing.com/news/stock-market-news/new-hope-shares-fall-to-15week-low-as-quarterly-coal-output-drops-98-5028325"/>
-        <updated>2026-11-16T02:50:52.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alerus financial SVP sells $19,778 of common stock]]></title>
-        <id>https://www.investing.com/news/insider-trading-news/alerus-financial-svp-sells-19778-of-common-stock-93CH-5028323</id>
-        <link href="https://www.investing.com/news/insider-trading-news/alerus-financial-svp-sells-19778-of-common-stock-93CH-5028323"/>
-        <updated>2026-11-16T02:46:13.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Japan’s economy unexpectedly shrinks as inflation squeezes households]]></title>
-        <id>https://www.investing.com/news/economy-news/japans-economy-unexpectedly-shrinks-in-julyseptember-as-consumption-falters-5028233</id>
-        <link href="https://www.investing.com/news/economy-news/japans-economy-unexpectedly-shrinks-in-julyseptember-as-consumption-falters-5028233"/>
-        <updated>2026-11-16T02:36:52.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[After days of flight disruptions, officials see system back to normal by Monday]]></title>
-        <id>https://www.investing.com/news/stock-market-news/us-air-travel-disruptions-continue-into-third-day-5028023</id>
-        <link href="https://www.investing.com/news/stock-market-news/us-air-travel-disruptions-continue-into-third-day-5028023"/>
-        <updated>2026-11-16T02:36:37.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[J&J looks to buy Ollin Biosciences for up to $3.4 billion, FT says]]></title>
-        <id>https://www.investing.com/news/stock-market-news/jj-looks-to-buy-ollin-biosciences-for-up-to-34-billion-ft-says-5028322</id>
-        <link href="https://www.investing.com/news/stock-market-news/jj-looks-to-buy-ollin-biosciences-for-up-to-34-billion-ft-says-5028322"/>
-        <updated>2026-11-16T02:36:25.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[China factory output, retail sales miss forecasts in Oct]]></title>
-        <id>https://www.investing.com/news/economic-indicators/china-factory-output-retail-sales-miss-forecasts-in-oct-5028314</id>
-        <link href="https://www.investing.com/news/economic-indicators/china-factory-output-retail-sales-miss-forecasts-in-oct-5028314"/>
-        <updated>2026-11-16T02:14:11.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-16T01:47:57.000Z</updated>
-        <summary type="html"><![CDATA[The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Black Friday and tax return scams  - don't fall for these]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cm4gnlz2p61ko#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/cm4gnlz2p61ko?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-16T00:50:39.000Z</updated>
-        <summary type="html"><![CDATA[Tens of thousands of scams are reported to HMRC - so it has advice on how to spot a fake request and refund.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Black Friday and tax return scams  - don't fall for these]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cm4gnlz2p61ko#3</id>
-        <link href="https://www.bbc.co.uk/news/articles/cm4gnlz2p61ko?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-16T00:50:39.000Z</updated>
-        <summary type="html"><![CDATA[Tens of thousands of scams are reported to HMRC - so it has advice on how to spot a fake request and refund.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Megaspeed Says Alice Huang Left Company in August 2025]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/megaspeed-alice-huang-nvidia-china.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/megaspeed-alice-huang-nvidia-china.html"/>
-        <updated>2026-11-16T00:01:35.000Z</updated>
-        <summary type="html"><![CDATA[The Singaporean company’s statement added to the timeline involving Ms. Huang, a former executive who had a relationship with Jensen Huang of Nvidia. U.S. officials say she was spying for China.]]></summary>
-        <author>
-            <name>Ali Watkins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cut national insurance for under-25s to create jobs, Milburn report to say]]></title>
-        <id>https://www.bbc.co.uk/news/articles/c6p9dzmj514ko#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-15T22:30:03.000Z</updated>
-        <summary type="html"><![CDATA[The report being launched this week will suggest gradually reducing employment costs over five years.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UK will have 'voice' but no vote on EU food rules in Brexit reset]]></title>
-        <id>https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-15T22:00:24.000Z</updated>
-        <summary type="html"><![CDATA[EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Do supervoting and non voting shares fundamentally undermine the value investing concept?]]></title>
         <id>https://www.reddit.com/r/investing/comments/1xx63zp/do_supervoting_and_non_voting_shares/</id>
         <link href="https://www.reddit.com/r/investing/comments/1xx63zp/do_supervoting_and_non_voting_shares/"/>
@@ -11149,26 +11499,6 @@ I’m curious about the general tradeoffs. Thanks.
  [link]   [comments]]]></summary>
         <author>
             <name>Lose money with friends!</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[F.D.A. Rejects Closely Watched Lung Cancer Drug From China]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/fda-lung-cancer-drug-china.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/fda-lung-cancer-drug-china.html"/>
-        <updated>2026-11-15T20:33:07.000Z</updated>
-        <summary type="html"><![CDATA[The treatment, called ivonescimab, has become a symbol of China’s rise in drug development.]]></summary>
-        <author>
-            <name>Rebecca Robbins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Behind the All-American Ralph Lauren Brand Is a French C.E.O.]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/ralph-lauren-patrice-louvet.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/ralph-lauren-patrice-louvet.html"/>
-        <updated>2026-11-15T20:31:10.000Z</updated>
-        <summary type="html"><![CDATA[Patrice Louvet on working with Ralph Lauren, the man, winning over Generation Z and striking a balance between magic and logic.]]></summary>
-        <author>
-            <name>Jordyn Holman</name>
         </author>
     </entry>
     <entry>
@@ -11214,103 +11544,6 @@ I’m curious about the general tradeoffs. Thanks.
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Minister backs legal right to job support for young people]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-15T13:06:15.000Z</updated>
-        <summary type="html"><![CDATA[The work and pensions secretary said the level of support currently on offer was too vague.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Outlook Outage and FAA Groundstop Show Dependence on Fragile Technology]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/technology-dependence-microsoft-airlines.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/technology-dependence-microsoft-airlines.html"/>
-        <updated>2026-11-15T10:02:06.000Z</updated>
-        <summary type="html"><![CDATA[Incidents involving Microsoft’s Outlook and the Federal Aviation Administration this past week demonstrated our dependence on fragile technology.]]></summary>
-        <author>
-            <name>Steve Lohr</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang’s Downfall Brings Disbelief in Taiwan]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/jensen-huang-taiwan.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/jensen-huang-taiwan.html"/>
-        <updated>2026-11-15T10:01:57.000Z</updated>
-        <summary type="html"><![CDATA[The Nvidia chief executive’s resignation shocked people in his birthplace, where he is called “the people’s dad.”]]></summary>
-        <author>
-            <name>Li Yuan and An Rong Xu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Human Reads the Anthropic I.P.O. Filing]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html"/>
-        <updated>2026-11-15T10:01:56.000Z</updated>
-        <summary type="html"><![CDATA[The prospectus is unparalleled in its willingness to discuss existential risk. But does honesty bring comfort?]]></summary>
-        <author>
-            <name>Dan Barry</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[They Want to Be Doctors. Student Loan Caps Are Complicating Their Dreams.]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/medical-school-student-loan-caps.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/medical-school-student-loan-caps.html"/>
-        <updated>2026-11-15T10:01:42.000Z</updated>
-        <summary type="html"><![CDATA[This year, the first class of medical students will begin their journey to becoming physicians under new rules limiting how much they can borrow for school.]]></summary>
-        <author>
-            <name>Kaan Ozcan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In a Sloppified A.I. World, Only Humans Can Build ‘Ecosystems’]]></title>
-        <id>https://www.nytimes.com/2026/11/15/business/tech-jobs-ai-ecosystem.html</id>
-        <link href="https://www.nytimes.com/2026/11/15/business/tech-jobs-ai-ecosystem.html"/>
-        <updated>2026-11-15T10:00:14.000Z</updated>
-        <summary type="html"><![CDATA[The people ushering in the artificial intelligence revolution are also doubling down on in-person relationships in their own industry.]]></summary>
-        <author>
-            <name>Lora Kelley</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Saudi-led coalition intercepts missiles towards Riyadh, drones in Eastern Province]]></title>
-        <id>https://www.investing.com/news/commodities-news/saudiled-coalition-intercepts-missiles-towards-riyadh-drones-in-eastern-province-5027639</id>
-        <link href="https://www.investing.com/news/commodities-news/saudiled-coalition-intercepts-missiles-towards-riyadh-drones-in-eastern-province-5027639"/>
-        <updated>2026-11-15T03:12:19.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[U.S. diesel prices fall below $6 a gallon to two-month low]]></title>
-        <id>https://www.investing.com/news/economy-news/us-diesel-prices-fall-below-6-a-gallon-to-twomonth-low-5027641</id>
-        <link href="https://www.investing.com/news/economy-news/us-diesel-prices-fall-below-6-a-gallon-to-twomonth-low-5027641"/>
-        <updated>2026-11-15T03:02:25.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[kdt ibotta holdings, 10% owner, sells $11.7M in ibotta stock]]></title>
-        <id>https://www.investing.com/news/insider-trading-news/kdt-ibotta-holdings-10-owner-sells-117m-in-ibotta-stock-93CH-5027640</id>
-        <link href="https://www.investing.com/news/insider-trading-news/kdt-ibotta-holdings-10-owner-sells-117m-in-ibotta-stock-93CH-5027640"/>
-        <updated>2026-11-15T03:01:12.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Some Flights Were Exempt From the Ground Stop]]></title>
-        <id>https://www.nytimes.com/2026/11/14/business/faa-ground-stop-exceptions-airlines.html</id>
-        <link href="https://www.nytimes.com/2026/11/14/business/faa-ground-stop-exceptions-airlines.html"/>
-        <updated>2026-11-15T02:52:12.000Z</updated>
-        <summary type="html"><![CDATA[Dozens of international flights departed from the United States during Friday’s nationwide ground stop. Some planes also left for Hawaii from the West Coast.]]></summary>
-        <author>
-            <name>Emmett Lindner</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Inflation isn't going away. Here's what that means for interest rates.]]></title>
         <id>https://www.reddit.com/r/finance/comments/1xwkgbo/inflation_isnt_going_away_heres_what_that_means/</id>
         <link href="https://www.reddit.com/r/finance/comments/1xwkgbo/inflation_isnt_going_away_heres_what_that_means/"/>
@@ -11322,109 +11555,6 @@ I’m curious about the general tradeoffs. Thanks.
  [link]   [comments]]]></summary>
         <author>
             <name>Financial news and views</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US air travel disruptions to persist until late on Sunday, FAA head says]]></title>
-        <id>https://www.investing.com/news/stock-market-news/thousands-of-us-flights-canceled-delayed-as-air-travel-system-recovers-from-shutdown-5027394</id>
-        <link href="https://www.investing.com/news/stock-market-news/thousands-of-us-flights-canceled-delayed-as-air-travel-system-recovers-from-shutdown-5027394"/>
-        <updated>2026-11-15T02:48:20.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[San Juan Basin Royalty Trust director Eric Oliver buys $1.4M in units]]></title>
-        <id>https://www.investing.com/news/insider-trading-news/san-juan-basin-royalty-trust-director-eric-oliver-buys-14m-in-units-93CH-5027635</id>
-        <link href="https://www.investing.com/news/insider-trading-news/san-juan-basin-royalty-trust-director-eric-oliver-buys-14m-in-units-93CH-5027635"/>
-        <updated>2026-11-15T02:46:16.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US judge again blocks Trump’s makeover plan for DC golf course]]></title>
-        <id>https://www.investing.com/news/economy-news/us-judge-again-blocks-trumps-makeover-plan-for-dc-golf-course-5027633</id>
-        <link href="https://www.investing.com/news/economy-news/us-judge-again-blocks-trumps-makeover-plan-for-dc-golf-course-5027633"/>
-        <updated>2026-11-15T02:42:22.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UK to expand youth job guarantee program amid rising unemployment]]></title>
-        <id>https://www.investing.com/news/economy-news/uk-to-expand-youth-job-guarantee-program-amid-rising-unemployment-5027632</id>
-        <link href="https://www.investing.com/news/economy-news/uk-to-expand-youth-job-guarantee-program-amid-rising-unemployment-5027632"/>
-        <updated>2026-11-15T02:16:30.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Evercore explains why Apple has the right assets to win the personal agents race]]></title>
-        <id>https://www.investing.com/news/stock-market-news/evercore-explains-why-apple-has-the-right-assets-to-win-the-personal-agents-race-5027628</id>
-        <link href="https://www.investing.com/news/stock-market-news/evercore-explains-why-apple-has-the-right-assets-to-win-the-personal-agents-race-5027628"/>
-        <updated>2026-11-15T01:38:04.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Orion Energy Systems CEO Sally Washlow buys $9,906 in common stock]]></title>
-        <id>https://www.investing.com/news/insider-trading-news/orion-energy-systems-ceo-sally-washlow-buys-9906-in-common-stock-93CH-5027626</id>
-        <link href="https://www.investing.com/news/insider-trading-news/orion-energy-systems-ceo-sally-washlow-buys-9906-in-common-stock-93CH-5027626"/>
-        <updated>2026-11-15T01:31:12.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US diesel below $6 a gallon at 2-month low on easing tensions, weaker demand]]></title>
-        <id>https://www.investing.com/news/commodities-news/us-diesel-below-6-a-gallon-at-2month-low-on-easing-tensions-weaker-demand-5027622</id>
-        <link href="https://www.investing.com/news/commodities-news/us-diesel-below-6-a-gallon-at-2month-low-on-easing-tensions-weaker-demand-5027622"/>
-        <updated>2026-11-15T01:24:20.000Z</updated>
-        <author>
-            <name>Reuters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SpaceX Makes History With Successful Rocket Catch in Texas]]></title>
-        <id>https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html</id>
-        <link href="https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html"/>
-        <updated>2026-11-15T00:36:32.000Z</updated>
-        <summary type="html"><![CDATA[The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX’s vision of building fully reusable rockets.]]></summary>
-        <author>
-            <name>Kenneth Chang</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beauty advent calendars can cost hundreds - but are they value for money?]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cqn83l442724o#0</id>
-        <link href="https://www.bbc.co.uk/news/articles/cqn83l442724o?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-11-15T00:01:07.000Z</updated>
-        <summary type="html"><![CDATA[Beauty calendars have become a Christmas staple and have become particularly popular with female shoppers.]]></summary>
-        <author>
-            <name>BBC News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Family Dollar to Pay $63 Million Settlement for Overcharging Customers]]></title>
-        <id>https://www.nytimes.com/2026/11/14/business/family-dollar-overcharging-settlement.html</id>
-        <link href="https://www.nytimes.com/2026/11/14/business/family-dollar-overcharging-settlement.html"/>
-        <updated>2026-11-14T23:20:04.000Z</updated>
-        <summary type="html"><![CDATA[Since 2023, the discount retailer has been overcharging shoppers “millions of dollars” at checkout, according to a complaint filed by federal regulators and 17 states.]]></summary>
-        <author>
-            <name>Rebecca Chao</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ground Stop Highlights Chronic Vulnerabilities in Air Traffic System]]></title>
-        <id>https://www.nytimes.com/2026/11/14/us/politics/ground-stop-air-traffic-faa.html</id>
-        <link href="https://www.nytimes.com/2026/11/14/us/politics/ground-stop-air-traffic-faa.html"/>
-        <updated>2026-11-14T23:14:32.000Z</updated>
-        <summary type="html"><![CDATA[The Federal Aviation Administration’s aging air traffic control infrastructure has had several disruptive failures in recent months, as officials have sought to make upgrades.]]></summary>
-        <author>
-            <name>Karoun Demirjian</name>
         </author>
     </entry>
     <entry>
