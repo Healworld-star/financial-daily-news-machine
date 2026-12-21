@@ -6,6 +6,46 @@
       "siteUrl": "https://www.bbc.co.uk/news/business",
       "articles": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
+          "author": null,
+          "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-20T09:37:08.000Z",
+          "wordCount": 6681,
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o#3",
+          "author": null,
+          "description": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-20T07:40:58.000Z",
+          "wordCount": 7956,
+          "title": "BBQ was used to heat home, fire service says",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b243/live/18ad6840-fb02-11f1-a65e-c357c97eeb8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o#3",
+          "author": null,
+          "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+          "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-20T06:47:12.000Z",
+          "wordCount": 10288,
+          "title": "The food banks relieving Christmas anxiety",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#0",
+          "author": null,
+          "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-20T00:40:33.000Z",
+          "wordCount": 8659,
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/c62emdly9vqo#3",
           "author": null,
           "description": "Students explain how they cope with life one of the UK's least affordable places to rent.",
@@ -3664,116 +3704,6 @@
           "wordCount": 7420,
           "title": "Employers are being asked to give interview feedback - here's what applicants want",
           "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fb80/live/784ad260-e4e1-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/sounds/play/m0034lmq#5",
-          "author": null,
-          "description": "The money stolen by criminals through fake investments doubles in just two years.",
-          "link": "https://www.bbc.co.uk/sounds/play/m0034lmq?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-21T12:30:00.000Z",
-          "wordCount": 7244,
-          "title": "Money Box",
-          "imageUrl": "https://ichef.bbci.co.uk/images/ic/1024x576/p0pp01q5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmy49l3x893jo#3",
-          "author": null,
-          "description": "A council is urging people to seek support with rising energy costs on heating this winter.",
-          "link": "https://www.bbc.co.uk/news/articles/cmy49l3x893jo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-21T12:09:49.000Z",
-          "wordCount": 7070,
-          "title": "Sessions offer advice on rising energy costs",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/641f/live/fedb2590-e41f-11f1-9e08-55a8a3b48445.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o#0",
-          "author": null,
-          "description": "We put four AI models to the test to see if they could save us money on a new TV.",
-          "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-21T00:06:11.000Z",
-          "wordCount": 8983,
-          "title": "Can AI really help spot Black Friday deals? We put it to the test",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcbf/live/85d51550-e435-11f1-8346-933d3547e297.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo#0",
-          "author": null,
-          "description": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
-          "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T22:42:47.000Z",
-          "wordCount": 7714,
-          "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/03d5/live/7b6fe9b0-e4ed-11f1-8781-bf15c9202663.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko#0",
-          "author": null,
-          "description": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
-          "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T20:54:12.000Z",
-          "wordCount": 7084,
-          "title": "Trump threatens ban on US firms building AI data centres overseas",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5eb0/live/a9cadc20-e529-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o#0",
-          "author": null,
-          "description": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
-          "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T17:49:48.000Z",
-          "wordCount": 9240,
-          "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b92/live/7ef50e70-e511-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo#0",
-          "author": null,
-          "description": "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements.",
-          "link": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T16:41:52.000Z",
-          "wordCount": 7812,
-          "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd6d/live/fa851d90-e4fe-11f1-a8e4-b1e12a49db15.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo#3",
-          "author": null,
-          "description": "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements.",
-          "link": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T16:41:52.000Z",
-          "wordCount": 7812,
-          "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd6d/live/fa851d90-e4fe-11f1-a8e4-b1e12a49db15.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c6808y974d13o#5",
-          "author": null,
-          "description": "A landlord says he took £100 in fake banknotes during his pub's opening weekend.",
-          "link": "https://www.bbc.co.uk/news/videos/c6808y974d13o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T15:40:40.000Z",
-          "wordCount": 7708,
-          "title": "Could you spot a fake banknote?",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18b9/live/0967ee90-e4f6-11f1-a8e4-b1e12a49db15.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqpv94x1zj89o#5",
-          "author": null,
-          "description": "A behind the scenes cyber-security operation has taken place to secure tens of thousands of refrigeration units from hackers, the BBC has learned.",
-          "link": "https://www.bbc.co.uk/news/videos/cqpv94x1zj89o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T15:08:16.000Z",
-          "wordCount": 7741,
-          "title": "The secret cyber scramble to protect UK fridge freezers",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7ab4/live/c7c315c0-e4e9-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c62l5jweqr4ko#3",
-          "author": null,
-          "description": "Student-led protests have swept across Europe in response to the rising cost of living, housing shortages and underfunded education.",
-          "link": "https://www.bbc.co.uk/news/videos/c62l5jweqr4ko?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-20T14:43:39.000Z",
-          "wordCount": 7577,
-          "title": "Thousands join cost of living protests across Europe",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2106/live/d570a170-e4e8-11f1-99b6-a35a62fa4264.jpg"
         }
       ]
     },
@@ -3788,6 +3718,66 @@
       "feedUrl": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
       "siteUrl": "https://www.nytimes.com/section/business",
       "articles": [
+        {
+          "id": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+          "author": "Rebecca F. Elliott, Tyler Pager and Anatoly Kurmanaev",
+          "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+          "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+          "publishedOn": "2026-12-20T20:59:44.000Z",
+          "wordCount": null,
+          "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+          "author": "Ivan Penn",
+          "description": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+          "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+          "publishedOn": "2026-12-20T20:34:38.000Z",
+          "wordCount": null,
+          "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+          "author": "Sarah Kliff and Irena Hwang",
+          "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+          "publishedOn": "2026-12-20T18:38:26.000Z",
+          "wordCount": null,
+          "title": "Cancer Research Has Been Disrupted Under Trump",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+          "author": "Eli Saslow and Erin Schaff",
+          "description": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+          "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+          "publishedOn": "2026-12-20T14:15:01.000Z",
+          "wordCount": null,
+          "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+          "author": "Brian J. O’Connor",
+          "description": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+          "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+          "publishedOn": "2026-12-20T12:13:04.000Z",
+          "wordCount": null,
+          "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+          "author": "Max Read",
+          "description": "Plus: Surprise days off and a co-worker who throws herself a party.",
+          "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+          "publishedOn": "2026-12-20T10:01:44.000Z",
+          "wordCount": null,
+          "title": "Do My Colleagues Want to Ruin My Health?",
+          "imageUrl": null
+        },
         {
           "id": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
           "author": "Brooks Barnes",
@@ -7877,196 +7867,6 @@
           "wordCount": null,
           "title": "The Used Car Industry Is Booming. This N.J. Campus Is Setting the Price.",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/21/world/europe/maldon-sea-salt-artisanal-scandal.html",
-          "author": "Isabella Kwai",
-          "description": "The salt is a flaky favorite of food influencers and famous chefs. A revelation this week raised questions about what makes artisanal “artisanal.”",
-          "link": "https://www.nytimes.com/2026/11/21/world/europe/maldon-sea-salt-artisanal-scandal.html",
-          "publishedOn": "2026-11-21T14:01:15.000Z",
-          "wordCount": null,
-          "title": "Maldon Salt’s Authenticity Is Questioned, Leaving Foodies Shaken",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/21/business/dealbook/elon-musk-dealbook-summit.html",
-          "author": "Sarah Kessler",
-          "description": "The chief executive of Tesla and SpaceX spoke with Andrew Ross Sorkin at the DealBook Summit.",
-          "link": "https://www.nytimes.com/2026/11/21/business/dealbook/elon-musk-dealbook-summit.html",
-          "publishedOn": "2026-11-21T13:00:06.000Z",
-          "wordCount": null,
-          "title": "Elon Musk on His Politics, a Potential Merger and Ukraine",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/21/business/anthropic-stock-wall-street-silicon-valley.html",
-          "author": "Cory Weinberg",
-          "description": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on worries about artificial intelligence spending.",
-          "link": "https://www.nytimes.com/2026/11/21/business/anthropic-stock-wall-street-silicon-valley.html",
-          "publishedOn": "2026-11-21T10:03:45.000Z",
-          "wordCount": null,
-          "title": "Anthropic’s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/21/business/ai-emergency-plan.html",
-          "author": "Ron Lieber",
-          "description": "One person’s attempt to prepare for the unthinkable.",
-          "link": "https://www.nytimes.com/2026/11/21/business/ai-emergency-plan.html",
-          "publishedOn": "2026-11-21T10:02:21.000Z",
-          "wordCount": null,
-          "title": "How to Plan for an A.I. Emergency, or Any Calamity",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/21/business/dealbook/dealbook-summit-portraits.html",
-          "author": "Brent Murray and Bryan Derballa",
-          "description": "Our photographer made portraits of the event’s interview subjects, including Hailey Bieber, Satya Nadella and Zohran Mamdani, after they left the stage.",
-          "link": "https://www.nytimes.com/2026/11/21/business/dealbook/dealbook-summit-portraits.html",
-          "publishedOn": "2026-11-21T10:02:15.000Z",
-          "wordCount": null,
-          "title": "The Faces of the 2026 DealBook Summit",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/bayer-settlement-roundup-cancer.html",
-          "author": "Kevin Draper",
-          "description": "The ruling, in a nationwide class-action suit, is expected to end tens of thousands of lawsuits by people claiming that Roundup caused non-Hodgkin lymphoma.",
-          "link": "https://www.nytimes.com/2026/11/20/business/bayer-settlement-roundup-cancer.html",
-          "publishedOn": "2026-11-21T03:23:04.000Z",
-          "wordCount": null,
-          "title": "Judge Approves $7 Billion Settlement Over Claims That Roundup Caused Cancer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/judge-approves-7-billion-settlement-over-claims-that-roundup-caused-cancer.html",
-          "author": "Kevin Draper",
-          "description": "The ruling, in a nationwide class-action suit, is expected to end tens of thousands of lawsuits by people claiming that Roundup caused non-Hodgkin lymphoma.",
-          "link": "https://www.nytimes.com/2026/11/20/business/judge-approves-7-billion-settlement-over-claims-that-roundup-caused-cancer.html",
-          "publishedOn": "2026-11-21T03:23:04.000Z",
-          "wordCount": null,
-          "title": "Judge Approves $7 Billion Settlement Over Claims That Roundup Caused Cancer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/nvidia-sec-accounting.html",
-          "author": "Lauren Hirsch, Matthew Goldstein and Jessica Silver-Greenberg",
-          "description": "Questions around the company’s accounting had surfaced amid revelations about its questionable chip sales in Asia.",
-          "link": "https://www.nytimes.com/2026/11/20/business/nvidia-sec-accounting.html",
-          "publishedOn": "2026-11-21T01:06:52.000Z",
-          "wordCount": null,
-          "title": "Nvidia Said to Face S.E.C. Probe Into Its Accounting Practices",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/anthropic-ai-stocks-sp500.html",
-          "author": "Joe Rennison",
-          "description": "The S&P 500 ended the day down more than 10 percent from its recent high, in a symbolic measure of investors’ souring mood.",
-          "link": "https://www.nytimes.com/2026/11/20/business/anthropic-ai-stocks-sp500.html",
-          "publishedOn": "2026-11-20T22:47:32.000Z",
-          "wordCount": null,
-          "title": "Stocks Skid Into a Correction, as A.I. Worries Intensify",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/nvidia-ceo-stock-succession-jensen-huang.html",
-          "author": "Jeff Sommer",
-          "description": "The stock value of a top executive is often less important than it initially seems. But Nvidia’s entanglement in U.S.-Chinese relations poses special problems.",
-          "link": "https://www.nytimes.com/2026/11/20/business/nvidia-ceo-stock-succession-jensen-huang.html",
-          "publishedOn": "2026-11-20T22:11:57.000Z",
-          "wordCount": null,
-          "title": "Stocks Often Prosper After an Abrupt C.E.O. Exit. Is Nvidia Different?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html",
-          "author": "Reggie Ugwu",
-          "description": "Numerous longtime users of the online marketplace have left the platform because they do not want their work training artificial intelligence. Etsy said it would revise its policy.",
-          "link": "https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html",
-          "publishedOn": "2026-11-20T21:50:44.000Z",
-          "wordCount": null,
-          "title": "Many Etsy Sellers Close Up Shop Over Site’s New A.I. Policy",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/arts/grand-theft-auto-vi-sales-revenue.html",
-          "author": "Marc Tracy",
-          "description": "Anticipation was high after a 13-year gap in the game franchise. No movie has ever made more than $3 billion at the box office.",
-          "link": "https://www.nytimes.com/2026/11/20/arts/grand-theft-auto-vi-sales-revenue.html",
-          "publishedOn": "2026-11-20T21:21:40.000Z",
-          "wordCount": null,
-          "title": "Grand Theft Auto VI Made $3.79 Billion in a Single Day",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/nissan-reapirs-hack-technology.html",
-          "author": "Jack Ewing",
-          "description": "The outage, which began a week ago, could delay repairs involving vehicle electronics and key fobs.",
-          "link": "https://www.nytimes.com/2026/11/20/business/nissan-reapirs-hack-technology.html",
-          "publishedOn": "2026-11-20T19:39:27.000Z",
-          "wordCount": null,
-          "title": "Nissan Shuts Down System Used for Repairs After Hack Attempt",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/tribal-gaming-kalshi.html",
-          "author": "Lauren McCarthy",
-          "description": "For decades, many U.S. tribes have relied on casinos and other gambling revenue for survival. Prediction markets have threatened their sovereignty, they have argued in court.",
-          "link": "https://www.nytimes.com/2026/11/20/business/tribal-gaming-kalshi.html",
-          "publishedOn": "2026-11-20T19:25:32.000Z",
-          "wordCount": null,
-          "title": "Inside the Fight Between Native American Tribes and Kalshi",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html",
-          "author": "Tony Romm and Ana Swanson",
-          "description": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference.",
-          "link": "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html",
-          "publishedOn": "2026-11-20T18:51:22.000Z",
-          "wordCount": null,
-          "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html",
-          "author": "Julian E. Barnes, Paul Mozur and Ana Swanson",
-          "description": "Companies linked to Alice Huang, the woman at the heart of the Nvidia scandal, are part of a network of Chinese tech firms and defense contractors that need advanced computing power.",
-          "link": "https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html",
-          "publishedOn": "2026-11-20T18:05:36.000Z",
-          "wordCount": null,
-          "title": "Alice Huang, Accused of Spying on Nvidia’s CEO, Is Linked to Firms With Ties to China’s Military",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/climate/van-cats-turkey.html",
-          "author": "Lisa Friedman and Rena Effendi",
-          "description": "A feline research center in Turkey uses air-conditioning and pools to keep residents comfortable as their numbers recover. And yes, they like to swim.",
-          "link": "https://www.nytimes.com/2026/11/20/climate/van-cats-turkey.html",
-          "publishedOn": "2026-11-20T17:13:20.000Z",
-          "wordCount": null,
-          "title": "Turkey’s Van Cats Contend With Rising Temperatures",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/business/is-your-employer-telling-you-to-use-ai-we-want-to-hear-from-you.html",
-          "author": "Noam Scheiber",
-          "description": "Please tell us what kind of instructions your employer is providing about A.I. We may include your experiences in an article.",
-          "link": "https://www.nytimes.com/2026/11/20/business/is-your-employer-telling-you-to-use-ai-we-want-to-hear-from-you.html",
-          "publishedOn": "2026-11-20T16:00:05.000Z",
-          "wordCount": null,
-          "title": "Is Your Employer Telling You to Use A.I.? We Want to Hear From You.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.nytimes.com/2026/11/20/us/politics/cftc-cryptocurrency-trump-memecoin.html",
-          "author": "Sharon LaFraniere",
-          "description": "Lawyers at the Commodity Futures Trading Commission looked into possible fraud soon after the digital token’s launch, then decided they would not get the commission’s support.",
-          "link": "https://www.nytimes.com/2026/11/20/us/politics/cftc-cryptocurrency-trump-memecoin.html",
-          "publishedOn": "2026-11-20T15:03:34.000Z",
-          "wordCount": null,
-          "title": "C.F.T.C. Officials Considered Investigating Trump’s Memecoin, Then Punted",
-          "imageUrl": null
         }
       ]
     },
@@ -8075,6 +7875,156 @@
       "feedUrl": "https://www.investing.com/rss/news.rss",
       "siteUrl": "https://www.investing.com",
       "articles": [
+        {
+          "id": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+          "publishedOn": "2026-12-21T02:36:20.000Z",
+          "wordCount": null,
+          "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg",
+            "length": "113171",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+          "publishedOn": "2026-12-21T02:24:18.000Z",
+          "wordCount": null,
+          "title": "Dollar retreats from highs as traders prepare to stand down for holidays",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBK01B_L.jpg",
+            "length": "39664",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK01B_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/2026-so-far-25-ai-picks-up-50-5-doubled-and-sold-check-your-2027-plan-here-5097418",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/2026-so-far-25-ai-picks-up-50-5-doubled-and-sold-check-your-2027-plan-here-5097418",
+          "publishedOn": "2026-12-21T02:21:07.000Z",
+          "wordCount": null,
+          "title": "2026 so far: 25 AI picks up 50%+, 5 doubled and sold. Check your 2027 plan here",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg",
+            "length": "84862",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/buckle-director-sells-40475-in-company-stock-93CH-5097416",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/buckle-director-sells-40475-in-company-stock-93CH-5097416",
+          "publishedOn": "2026-12-21T02:15:48.000Z",
+          "wordCount": null,
+          "title": "Buckle director sells $40,475 in company stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+            "length": "128832",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+          "publishedOn": "2026-12-21T02:01:11.000Z",
+          "wordCount": null,
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg",
+            "length": "68197",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-49775-in-stock-93CH-5097412",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-49775-in-stock-93CH-5097412",
+          "publishedOn": "2026-12-21T02:01:02.000Z",
+          "wordCount": null,
+          "title": "Grove Collaborative director buys $49,775 in stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+          "publishedOn": "2026-12-21T02:00:54.000Z",
+          "wordCount": null,
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
+            "length": "61916",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/insider-trading-news/daxor-cfo-robert-j-michel-buys-8100-in-common-stock-93CH-5097411",
+          "author": "Investing.com",
+          "description": "",
+          "link": "https://www.investing.com/news/insider-trading-news/daxor-cfo-robert-j-michel-buys-8100-in-common-stock-93CH-5097411",
+          "publishedOn": "2026-12-21T02:00:46.000Z",
+          "wordCount": null,
+          "title": "Daxor CFO Robert J. Michel buys $8,100 in common stock",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
+            "length": "135320",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
+          "publishedOn": "2026-12-21T02:00:39.000Z",
+          "wordCount": null,
+          "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+          "enclosure": {
+            "url": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg",
+            "length": "14118",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg"
+        },
+        {
+          "id": "https://www.investing.com/news/economy-news/us-senate-bans-sexual-relations-between-members-and-staff-5097111",
+          "author": "Reuters",
+          "description": "",
+          "link": "https://www.investing.com/news/economy-news/us-senate-bans-sexual-relations-between-members-and-staff-5097111",
+          "publishedOn": "2026-12-21T02:00:23.000Z",
+          "wordCount": null,
+          "title": "US Senate bans sexual relations between members and staff",
+          "enclosure": {
+            "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ08R_L.jpg",
+            "length": "85041",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ08R_L.jpg"
+        },
         {
           "id": "https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
           "author": "Investing.com",
@@ -12424,156 +12374,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/lipocine-director-john-higuchi-buys-225225-in-company-stock-93CH-5043135",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/lipocine-director-john-higuchi-buys-225225-in-company-stock-93CH-5043135",
-          "publishedOn": "2026-11-21T04:01:00.000Z",
-          "wordCount": null,
-          "title": "Lipocine director John Higuchi buys $225,225 in company stock",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-            "length": "212959",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/silgan-holdings-director-robert-lewis-sells-264-million-in-shares-93CH-5043128",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/silgan-holdings-director-robert-lewis-sells-264-million-in-shares-93CH-5043128",
-          "publishedOn": "2026-11-21T03:45:53.000Z",
-          "wordCount": null,
-          "title": "Silgan Holdings director Robert Lewis sells $2.64 million in shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
-            "length": "128832",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/home-depot-chair-edward-decker-sells-655m-in-shares-93CH-5043120",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/home-depot-chair-edward-decker-sells-655m-in-shares-93CH-5043120",
-          "publishedOn": "2026-11-21T03:31:06.000Z",
-          "wordCount": null,
-          "title": "Home Depot chair Edward Decker sells $6.55M in shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/LYNXMPEA5O0XG_M.jpg",
-            "length": "31293",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/LYNXMPEA5O0XG_M.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/peloton-chief-accounting-officer-saqib-baig-sells-14582-in-stock-93CH-5043119",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/peloton-chief-accounting-officer-saqib-baig-sells-14582-in-stock-93CH-5043119",
-          "publishedOn": "2026-11-21T03:30:57.000Z",
-          "wordCount": null,
-          "title": "Peloton chief accounting officer Saqib Baig sells $14,582 in stock",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEH6J0SJ_L.jpg",
-            "length": "22272",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEH6J0SJ_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/peloton-coo-charles-kirol-sells-35736-in-pton-shares-93CH-5043118",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/peloton-coo-charles-kirol-sells-35736-in-pton-shares-93CH-5043118",
-          "publishedOn": "2026-11-21T03:30:50.000Z",
-          "wordCount": null,
-          "title": "Peloton COO Charles Kirol sells $35,736 in PTON shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/Peloton_800x533_L_1600955586.jpg",
-            "length": "76673",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/Peloton_800x533_L_1600955586.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/san-juan-basin-royalty-trust-director-eric-oliver-buys-18m-units-93CH-5043117",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/san-juan-basin-royalty-trust-director-eric-oliver-buys-18m-units-93CH-5043117",
-          "publishedOn": "2026-11-21T03:30:48.000Z",
-          "wordCount": null,
-          "title": "San Juan Basin Royalty Trust director Eric Oliver buys $1.8M units",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg",
-            "length": "99672",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/company-news/wonder-weighs-grubhub-sale-as-retailers-emerge-as-potential-buyers--wsj-5043112",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/company-news/wonder-weighs-grubhub-sale-as-retailers-emerge-as-potential-buyers--wsj-5043112",
-          "publishedOn": "2026-11-21T03:21:20.000Z",
-          "wordCount": null,
-          "title": "Wonder weighs Grubhub sale as retailers emerge as potential buyers - WSJ",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEH940ZE_L.jpg",
-            "length": "76055",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEH940ZE_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/peloton-cco-dion-sanders-sells-519264-in-company-shares-93CH-5043108",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/peloton-cco-dion-sanders-sells-519264-in-company-shares-93CH-5043108",
-          "publishedOn": "2026-11-21T03:16:00.000Z",
-          "wordCount": null,
-          "title": "Peloton CCO Dion Sanders sells $519,264 in company shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEI170I5_L.jpg",
-            "length": "43517",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI170I5_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/cross-timbers-royalty-trust-director-eric-oliver-buys-72264-in-units-93CH-5043107",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/cross-timbers-royalty-trust-director-eric-oliver-buys-72264-in-units-93CH-5043107",
-          "publishedOn": "2026-11-21T03:15:57.000Z",
-          "wordCount": null,
-          "title": "Cross Timbers Royalty Trust director Eric Oliver buys $72,264 in units",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-            "length": "157240",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
-        },
-        {
-          "id": "https://www.investing.com/news/insider-trading-news/fold-holdings-ceo-william-reeves-sells-4950-in-shares-93CH-5043096",
-          "author": "Investing.com",
-          "description": "",
-          "link": "https://www.investing.com/news/insider-trading-news/fold-holdings-ceo-william-reeves-sells-4950-in-shares-93CH-5043096",
-          "publishedOn": "2026-11-21T03:01:00.000Z",
-          "wordCount": null,
-          "title": "Fold Holdings CEO William Reeves sells $4,950 in shares",
-          "enclosure": {
-            "url": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-            "length": "135320",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
         }
       ]
     },
